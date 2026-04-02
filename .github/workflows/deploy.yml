@@ -1,4 +1,4 @@
-name: $bog_demo_sum
+name: $bog_sum
 permissions: write-all
 
 on:
@@ -12,9 +12,9 @@ jobs:
     steps:
       - uses: hyoo-ru/mam_build@master2
         with:
-          package: 'bog/demo/sum'
+          package: 'bog/sum'
 
       - uses: hyoo-ru/gh-deploy@v4.4.1
         if: github.ref == 'refs/heads/main'
         with:
-          folder: 'bog/demo/sum/-'
+          folder: 'bog/sum/-'

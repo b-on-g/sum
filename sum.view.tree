@@ -1,4 +1,4 @@
-$bog_demo_sum $mol_app_quine
+$bog_sum $mol_app_quine
 	title \a + b
 	paths /
 		\../sum.view.tree
